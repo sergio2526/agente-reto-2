@@ -1,0 +1,16 @@
+# ~/my-app/sbxenv.yaml
+schemaVersion: "1"
+name: claude-my-app
+agent: claude
+workspace: .
+
+kits:
+  - sbx/claude:2.1.267
+  - sbx/playwright:1.61.1
+
+env:
+  NODE_ENV: development
+
+ports:
+  - sandbox: 3000
+    host: 3000
